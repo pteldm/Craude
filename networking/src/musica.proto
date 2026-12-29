@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+import "rootsdk/types.proto";
+
+// O que o client envia ao adicionar uma música
+message AddMusicaRequest {
+    string url = 1;
+}
+
+// O que o server retorna pra todo mundo
+message FilaAtualizada {
+    repeated string urls = 1; //repeated é array do tipo que a pessoa definir
+}
+
+service MusicService {
+    // Comando: client envia para o server
+    rpc AddMusica(AddMusicaRequest) returns (rootsdk.Void);
+
+    // Evento: server dispara para todos os clients conectados
+    rpc BroadcastFilaAtualizada(FilaAtualizada) returns (rootsdk.Void);
+}

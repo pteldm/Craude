@@ -1,0 +1,24 @@
+# Dependências
+node_modules/
+
+# Segredos e variáveis de ambiente (MUITO IMPORTANTE: contém seu DEV_TOKEN)
+.env
+.env.*
+server/.env
+
+# Arquivos compilados / build (gerados pelo TypeScript e Vite)
+dist/
+*.tsbuildinfo
+
+# Código gerado automaticamente pelo Root SDK (opcional, mas recomendado)
+networking/gen/
+
+# Banco de dados local de desenvolvimento
+*.sqlite3
+*.sqlite3-journal
+server/rootsdk.sqlite3
+
+# Logs e arquivos do sistema/editor
+*.log
+npm-debug.log*
+.DS_Store

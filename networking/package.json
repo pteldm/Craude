@@ -1,0 +1,6 @@
+{
+  "name": "@craude/networking",
+  "scripts": {
+    "build": "rootsdk build proto"
+  }
+}
